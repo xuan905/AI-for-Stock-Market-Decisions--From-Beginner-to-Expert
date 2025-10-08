@@ -1,0 +1,39 @@
+# requirements.txt
+# 專案：AI for Stock Market Decisions - From Beginner to Expert
+# 說明：此檔案列出本專案 Python 程式所需的第三方套件（以 pip 可安裝的名稱為準）。
+# 以下為偵測程式碼中常見 import 所整理的建議清單，可能包含不同模組的替代方案（例如 TensorFlow 在 Apple Silicon 上建議改安裝 tensorflow-macos + tensorflow-metal）。
+# 如果你使用虛擬環境（建議），請先建立並啟用 venv 或使用 conda，然後執行：
+# zsh/powershell
+#   python -m venv .venv
+#   source .venv/bin/activate   # macOS / Linux (zsh)
+#   .\.venv\Scripts\Activate   # Windows PowerShell
+#   pip install -r requirements.txt
+# 若使用 conda：
+#   conda create -n aistock python=3.10 -y
+#   conda activate aistock
+#   pip install -r requirements.txt
+# 針對 Apple Silicon (M1/M2) 的 TensorFlow：
+#   pip install -U pip
+#   pip install tensorflow-macos tensorflow-metal
+# 或改用 CPU 版本（跨平台）：pip install tensorflow
+
+numpy
+pandas
+matplotlib
+seaborn
+yfinance
+mplfinance
+scikit-learn
+xgboost
+tensorflow
+gym
+gymnasium
+
+# 可選（視需求）：
+# tensorflow-macos
+# tensorflow-metal
+
+# 備註：
+# - 若僅進行資料處理、可視化與傳統機器學習 (scikit-learn/xgboost)，可先安裝前 8 項套件。
+# - 若在 Windows 或非 Apple 機器上使用 GPU 加速 TensorFlow，請依官方文件安裝相容的 CUDA / cuDNN。
+# - 若出現套件相依性或編譯問題，建議使用 conda 建構隔離環境。
